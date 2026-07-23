@@ -18,5 +18,3 @@ Spend and conversion value both jump from September onward (Fall) versus a clear
 ## 6. Investigate the London underperformance
 London trails both Birmingham and Manchester on conversion value (£532K vs £550K and £650K) despite comparable spend allocation. Audit London-specific targeting, creative, and audience overlap with the other two cities to identify whether this is a market-saturation issue or a targeting mismatch.
 
-## 7. Fix the CPC/CPA reporting before sharing this dashboard further
-The pivot's own "CPC" grand-total figure is mathematically invalid (it sums an already-averaged column instead of recalculating the rate). Replace it with a proper DAX measure — `DIVIDE([Total_Spend], SUM(FactTable[Clicks]))` — before this dashboard is used for decision-making, so stakeholders don't act on an inflated number.
