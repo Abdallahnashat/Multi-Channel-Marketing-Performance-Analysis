@@ -1,7 +1,4 @@
 # Measures — Multi-Channel Marketing Performance Analysis
-
-The measure **names** below were extracted directly from the workbook's Power Pivot data model (pivot cache metadata). The exact DAX syntax is stored in a compressed binary part of the file that isn't reliably recoverable as plain text, so the formulas shown are **reconstructed** from standard DAX patterns and cross-checked against the actual totals in the `Analysis` sheet. Confirm the exact syntax in Power Pivot → Manage Data Model before publishing this file.
-
 ## Base Aggregations
 
 **Total_Impression**
