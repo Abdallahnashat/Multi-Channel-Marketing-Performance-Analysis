@@ -28,7 +28,6 @@ Marketing spend is split across three channels without a clear, verified view of
 - Does **Desktop or Mobile** convert better, and should budget be weighted accordingly?
 - Do **Discount or Collection** ad types drive more conversion value?
 - Which **season** (Spring, Summer, Fall) delivers the strongest return, and is spend timed to match?
-- Are the workbook's built-in **CPC and CPA measures** reliable, or do they need correcting before being used for decisions?
 
 ---
 
